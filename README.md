@@ -1,4 +1,4 @@
-# Facebook and Instagram connectors for GDataStudio
+# mern-realtime
 Google Data Studio connectors to fetch data from Graph API.
 
 ## Connectors organization
