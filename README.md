@@ -1,4 +1,4 @@
-# foreveryone
+# XProc
 Google Data Studio connectors to fetch data from Graph API.
 
 ## Connectors organization
